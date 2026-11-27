@@ -1,0 +1,20 @@
+{
+  "total": 699,
+  "leagues": {
+    "tr": 95,
+    "eng": 99,
+    "esp": 96,
+    "ita": 97,
+    "ger": 96,
+    "fra": 96
+  },
+  "topics": {
+    "clubs": 183,
+    "players": 240,
+    "coaches": 113,
+    "leaders": 99,
+    "game": 64
+  },
+  "normal": 350,
+  "hard": 349
+}
